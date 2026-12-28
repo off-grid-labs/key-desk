@@ -5,9 +5,8 @@
 Guest door codes from your booking calendar, plus codes for owners, maintenance and more.
 
 Key Desk is a Home Assistant app for short-term rental properties. It was
-formerly called Guest Lock PIN Manager. The GitHub repository and the app slug
-(`guest-lock-manager`) keep the old name, so existing installs update in place
-and keep their settings, codes, calendars and API tokens.
+formerly called Guest Lock PIN Manager. An install from this repository is a new
+app that is set up from scratch: nothing carries over from the old app.
 
 ## Features
 
@@ -193,10 +192,10 @@ rest_command:
     url: "http://localhost:8099/api/locks/<lock id>/lock"
     method: post
     headers:
-      Authorization: !secret guest_lock_token
+      Authorization: !secret key_desk_token
 ```
 
-with `guest_lock_token: "Bearer glm_..."` (a Lock control token) in `secrets.yaml`.
+with `key_desk_token: "Bearer kd_..."` (a Lock control token) in `secrets.yaml`.
 
 ### Connection to Z-Wave JS
 
@@ -304,7 +303,7 @@ See the note on Airbnb's suggested door code under *Guest codes*.
 # sidebar so no API token is needed (local development only)
 cd backend
 export HA_URL=http://homeassistant.local:8123 HA_TOKEN=<long-lived token>
-GLM_INGRESS_PROXY_IP=127.0.0.1 go run ./cmd/server -data ./data -static ../frontend/dist
+KD_INGRESS_PROXY_IP=127.0.0.1 go run ./cmd/server -data ./data -static ../frontend/dist
 
 # Frontend (separate terminal; proxies /api to :8099)
 cd frontend
@@ -334,7 +333,7 @@ do.
 ### Building Docker Image
 
 ```bash
-docker build -t guest-lock-manager:dev .
+docker build -t key-desk:dev .
 ```
 
 ### Project Structure

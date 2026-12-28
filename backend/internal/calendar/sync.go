@@ -9,9 +9,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/guest-lock-manager/backend/internal/pin"
-	"github.com/guest-lock-manager/backend/internal/storage"
-	"github.com/guest-lock-manager/backend/internal/storage/models"
+	"github.com/off-grid-labs/key-desk/backend/internal/pin"
+	"github.com/off-grid-labs/key-desk/backend/internal/storage"
+	"github.com/off-grid-labs/key-desk/backend/internal/storage/models"
 )
 
 // SyncService handles calendar synchronization and PIN generation.

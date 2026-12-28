@@ -175,7 +175,7 @@ func (c *ZWaveJSUIClient) Invoke(ctx context.Context, cmd map[string]any) (json.
 		ctx, cancel = context.WithTimeout(ctx, c.timeout)
 		defer cancel()
 	}
-	return c.zw.call(ctx, fmt.Sprintf("glm-%d", c.seq.Add(1)), cmd)
+	return c.zw.call(ctx, fmt.Sprintf("kd-%d", c.seq.Add(1)), cmd)
 }
 
 // Subscribe returns Z-Wave JS event messages (raw JSON) from the shared

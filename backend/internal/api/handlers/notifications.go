@@ -4,8 +4,8 @@ import (
 	"encoding/json"
 	"net/http"
 
-	"github.com/guest-lock-manager/backend/internal/api/middleware"
-	"github.com/guest-lock-manager/backend/internal/notify"
+	"github.com/off-grid-labs/key-desk/backend/internal/api/middleware"
+	"github.com/off-grid-labs/key-desk/backend/internal/notify"
 )
 
 // GetNotifications returns HA's notify services and the configured targets.

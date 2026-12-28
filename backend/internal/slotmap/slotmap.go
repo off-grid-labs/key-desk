@@ -20,9 +20,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/guest-lock-manager/backend/internal/lock"
-	"github.com/guest-lock-manager/backend/internal/pin"
-	"github.com/guest-lock-manager/backend/internal/storage"
+	"github.com/off-grid-labs/key-desk/backend/internal/lock"
+	"github.com/off-grid-labs/key-desk/backend/internal/pin"
+	"github.com/off-grid-labs/key-desk/backend/internal/storage"
 )
 
 // LockReader reads user code state from the locks.

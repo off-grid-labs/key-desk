@@ -8,8 +8,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/guest-lock-manager/backend/internal/storage"
-	"github.com/guest-lock-manager/backend/internal/storage/models"
+	"github.com/off-grid-labs/key-desk/backend/internal/storage"
+	"github.com/off-grid-labs/key-desk/backend/internal/storage/models"
 )
 
 // A booking cancelled on Airbnb (dropped from the feed, so the sync marks it

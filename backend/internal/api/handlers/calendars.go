@@ -6,11 +6,11 @@ import (
 	"net/http"
 
 	"github.com/gorilla/mux"
-	"github.com/guest-lock-manager/backend/internal/api/middleware"
-	"github.com/guest-lock-manager/backend/internal/calendar"
-	"github.com/guest-lock-manager/backend/internal/storage"
-	"github.com/guest-lock-manager/backend/internal/storage/models"
-	"github.com/guest-lock-manager/backend/internal/websocket"
+	"github.com/off-grid-labs/key-desk/backend/internal/api/middleware"
+	"github.com/off-grid-labs/key-desk/backend/internal/calendar"
+	"github.com/off-grid-labs/key-desk/backend/internal/storage"
+	"github.com/off-grid-labs/key-desk/backend/internal/storage/models"
+	"github.com/off-grid-labs/key-desk/backend/internal/websocket"
 )
 
 // Calendar request/response types

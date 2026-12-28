@@ -7,9 +7,9 @@ import (
 	"time"
 
 	"github.com/robfig/cron/v3"
-	"github.com/guest-lock-manager/backend/internal/storage"
-	"github.com/guest-lock-manager/backend/internal/storage/models"
-	"github.com/guest-lock-manager/backend/internal/websocket"
+	"github.com/off-grid-labs/key-desk/backend/internal/storage"
+	"github.com/off-grid-labs/key-desk/backend/internal/storage/models"
+	"github.com/off-grid-labs/key-desk/backend/internal/websocket"
 )
 
 // Scheduler manages periodic calendar sync jobs.

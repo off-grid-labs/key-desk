@@ -7,16 +7,16 @@ import (
 	"database/sql"
 	"encoding/json"
 	"fmt"
-	"github.com/guest-lock-manager/backend/internal/storage/models"
+	"github.com/off-grid-labs/key-desk/backend/internal/storage/models"
 	"net/http"
 	"regexp"
 	"strings"
 
 	"github.com/gorilla/mux"
-	"github.com/guest-lock-manager/backend/internal/api/middleware"
-	"github.com/guest-lock-manager/backend/internal/pin"
-	"github.com/guest-lock-manager/backend/internal/storage"
-	"github.com/guest-lock-manager/backend/internal/websocket"
+	"github.com/off-grid-labs/key-desk/backend/internal/api/middleware"
+	"github.com/off-grid-labs/key-desk/backend/internal/pin"
+	"github.com/off-grid-labs/key-desk/backend/internal/storage"
+	"github.com/off-grid-labs/key-desk/backend/internal/websocket"
 )
 
 // StaticPINSync is the part of the static PIN scheduler the handlers need.

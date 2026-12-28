@@ -5,7 +5,7 @@ import (
 	"database/sql"
 	"time"
 
-	"github.com/guest-lock-manager/backend/internal/storage/models"
+	"github.com/off-grid-labs/key-desk/backend/internal/storage/models"
 )
 
 // StaticPINRepository handles database operations for static PINs.

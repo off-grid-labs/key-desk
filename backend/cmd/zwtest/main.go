@@ -20,7 +20,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/guest-lock-manager/backend/internal/lock"
+	"github.com/off-grid-labs/key-desk/backend/internal/lock"
 )
 
 func main() {

@@ -161,7 +161,7 @@ func (z *zwaveConn) connectAndServe(ctx context.Context) error {
 		return err
 	}
 	// Schema negotiation happens before the reader runs, inline.
-	if err := conn.WriteJSON(map[string]any{"messageId": "glm-schema", "command": "set_api_schema", "schemaVersion": hello.MaxSchemaVersion}); err != nil {
+	if err := conn.WriteJSON(map[string]any{"messageId": "kd-schema", "command": "set_api_schema", "schemaVersion": hello.MaxSchemaVersion}); err != nil {
 		conn.Close()
 		return fmt.Errorf("set_api_schema: %w", err)
 	}
@@ -171,7 +171,7 @@ func (z *zwaveConn) connectAndServe(ctx context.Context) error {
 			conn.Close()
 			return fmt.Errorf("set_api_schema: %w", err)
 		}
-		if m.Type == "result" && m.MessageID == "glm-schema" {
+		if m.Type == "result" && m.MessageID == "kd-schema" {
 			if !m.Success {
 				conn.Close()
 				return fmt.Errorf("set_api_schema(%d) refused: %s", hello.MaxSchemaVersion, m.ErrorCode)

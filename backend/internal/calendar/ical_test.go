@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/guest-lock-manager/backend/internal/storage"
+	"github.com/off-grid-labs/key-desk/backend/internal/storage"
 )
 
 const sampleICS = `BEGIN:VCALENDAR

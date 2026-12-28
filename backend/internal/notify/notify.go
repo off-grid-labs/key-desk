@@ -12,7 +12,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/guest-lock-manager/backend/internal/storage"
+	"github.com/off-grid-labs/key-desk/backend/internal/storage"
 )
 
 // Event kinds a target can subscribe to.

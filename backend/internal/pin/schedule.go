@@ -4,7 +4,7 @@ package pin
 import (
 	"time"
 
-	"github.com/guest-lock-manager/backend/internal/storage/models"
+	"github.com/off-grid-labs/key-desk/backend/internal/storage/models"
 )
 
 // ScheduleEvaluator evaluates whether PINs should be active based on schedules.

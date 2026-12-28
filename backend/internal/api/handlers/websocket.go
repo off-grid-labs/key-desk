@@ -6,7 +6,7 @@ import (
 	"time"
 
 	"github.com/gorilla/websocket"
-	ws "github.com/guest-lock-manager/backend/internal/websocket"
+	ws "github.com/off-grid-labs/key-desk/backend/internal/websocket"
 )
 
 var upgrader = websocket.Upgrader{

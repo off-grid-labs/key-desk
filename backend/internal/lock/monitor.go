@@ -9,7 +9,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/guest-lock-manager/backend/internal/storage"
+	"github.com/off-grid-labs/key-desk/backend/internal/storage"
 )
 
 // Monitor keeps a live view of each Z-Wave lock (battery and alarm values,

@@ -3,7 +3,7 @@
 
 name: "Key Desk"
 version: "0.0.3"
-slug: "guest-lock-manager"
+slug: "key-desk"
 description: "Guest door codes from your booking calendar, plus codes for owners, maintenance and more"
 url: "https://github.com/off-grid-labs/key-desk"
 
@@ -56,4 +56,4 @@ homeassistant_api: true
 auth_api: true
 
 # Image to use (optional)
-image: "your-registry/guest-lock-manager:0.0.3"
+image: "your-registry/key-desk:0.0.3"

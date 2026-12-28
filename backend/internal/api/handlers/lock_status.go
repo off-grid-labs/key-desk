@@ -6,8 +6,8 @@ import (
 	"strconv"
 
 	"github.com/gorilla/mux"
-	"github.com/guest-lock-manager/backend/internal/api/middleware"
-	"github.com/guest-lock-manager/backend/internal/lock"
+	"github.com/off-grid-labs/key-desk/backend/internal/api/middleware"
+	"github.com/off-grid-labs/key-desk/backend/internal/lock"
 )
 
 // GetLockStatuses returns live state, battery, alerts and last activity for

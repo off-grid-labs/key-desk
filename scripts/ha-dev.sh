@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Dev loop for the add-on on a real Home Assistant box, with no image registry.
 #
-# The repo is copied over SSH into /addons/guest-lock-manager, which Supervisor
-# sees as the local add-on "local_guest-lock-manager" and builds on the box.
+# The repo is copied over SSH into /addons/key-desk, which Supervisor
+# sees as the local add-on "local_key-desk" and builds on the box.
 #
 #   scripts/ha-dev.sh deploy     # copy source, (re)build, (re)start, show logs
 #   scripts/ha-dev.sh logs       # last 100 log lines
@@ -24,7 +24,7 @@ HA_SSH_PORT=${HA_SSH_PORT:-22}
 DEBUG_IMAGE=${DEBUG_IMAGE:-1}
 ZWAVE_JS_UI_WS_URL=${ZWAVE_JS_UI_WS_URL:-ws://$HA_HOST:3000}
 
-SLUG=guest-lock-manager
+SLUG=key-desk
 ADDON=local_$SLUG
 REMOTE_DIR=/addons/$SLUG
 ROOT=$(cd "$(dirname "$0")/.." && pwd)

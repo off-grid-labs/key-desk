@@ -4,7 +4,7 @@ import (
 	"log"
 	"time"
 
-	"github.com/guest-lock-manager/backend/internal/storage/models"
+	"github.com/off-grid-labs/key-desk/backend/internal/storage/models"
 )
 
 // EventBroadcaster handles broadcasting WebSocket events.

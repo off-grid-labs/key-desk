@@ -6,15 +6,15 @@ import (
 	"strings"
 
 	"github.com/gorilla/mux"
-	"github.com/guest-lock-manager/backend/internal/api/handlers"
-	"github.com/guest-lock-manager/backend/internal/api/middleware"
-	"github.com/guest-lock-manager/backend/internal/auth"
-	"github.com/guest-lock-manager/backend/internal/calendar"
-	"github.com/guest-lock-manager/backend/internal/lock"
-	"github.com/guest-lock-manager/backend/internal/notify"
-	"github.com/guest-lock-manager/backend/internal/slotmap"
-	"github.com/guest-lock-manager/backend/internal/storage"
-	"github.com/guest-lock-manager/backend/internal/websocket"
+	"github.com/off-grid-labs/key-desk/backend/internal/api/handlers"
+	"github.com/off-grid-labs/key-desk/backend/internal/api/middleware"
+	"github.com/off-grid-labs/key-desk/backend/internal/auth"
+	"github.com/off-grid-labs/key-desk/backend/internal/calendar"
+	"github.com/off-grid-labs/key-desk/backend/internal/lock"
+	"github.com/off-grid-labs/key-desk/backend/internal/notify"
+	"github.com/off-grid-labs/key-desk/backend/internal/slotmap"
+	"github.com/off-grid-labs/key-desk/backend/internal/storage"
+	"github.com/off-grid-labs/key-desk/backend/internal/websocket"
 )
 
 // NewRouter creates and configures the HTTP router with all API routes.

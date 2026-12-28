@@ -4,7 +4,9 @@
 
 ### Changed
 
-- The app is now called Key Desk (formerly Guest Lock PIN Manager). Updating keeps settings, codes, calendars and API tokens; nothing needs to be reinstalled.
+- The app is now called Key Desk (formerly Guest Lock PIN Manager) and lives at https://github.com/off-grid-labs/key-desk, with the slug `key-desk`.
+- Key Desk installs as a new app: nothing carries over from Guest Lock PIN Manager. Locks, calendars, static PINs, guest slot ranges, notification settings and API tokens are set up again.
+- API tokens now start with `kd_`. The environment variables are `KD_TOKEN` (Makefile) and `KD_INGRESS_PROXY_IP`.
 - New app, sidebar and browser tab icons.
 
 ## 0.4.0

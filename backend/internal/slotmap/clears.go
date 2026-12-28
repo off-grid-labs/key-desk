@@ -6,8 +6,8 @@ import (
 	"log"
 	"strings"
 
-	"github.com/guest-lock-manager/backend/internal/lock"
-	"github.com/guest-lock-manager/backend/internal/storage"
+	"github.com/off-grid-labs/key-desk/backend/internal/lock"
+	"github.com/off-grid-labs/key-desk/backend/internal/storage"
 )
 
 // ProcessClears queues a clear for every pending lock_slot_clears row. Each

@@ -6,14 +6,14 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/guest-lock-manager/backend/internal/calendar"
+	"github.com/off-grid-labs/key-desk/backend/internal/calendar"
 	"net/http"
 	"strings"
 
 	"github.com/gorilla/mux"
-	"github.com/guest-lock-manager/backend/internal/api/middleware"
-	"github.com/guest-lock-manager/backend/internal/storage"
-	"github.com/guest-lock-manager/backend/internal/websocket"
+	"github.com/off-grid-labs/key-desk/backend/internal/api/middleware"
+	"github.com/off-grid-labs/key-desk/backend/internal/storage"
+	"github.com/off-grid-labs/key-desk/backend/internal/websocket"
 )
 
 // GuestPinResponse represents a guest PIN in API responses.

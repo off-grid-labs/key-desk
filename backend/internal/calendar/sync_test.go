@@ -11,8 +11,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/guest-lock-manager/backend/internal/storage"
-	"github.com/guest-lock-manager/backend/internal/storage/models"
+	"github.com/off-grid-labs/key-desk/backend/internal/storage"
+	"github.com/off-grid-labs/key-desk/backend/internal/storage/models"
 )
 
 // feed serves an iCal feed whose events can be changed between syncs.

@@ -414,7 +414,7 @@ export class ApiRequestError extends Error {
 /**
  * Make an API request with error handling.
  */
-const TOKEN_KEY = 'glm_api_token';
+const TOKEN_KEY = 'kd_api_token';
 
 /** The API token saved in this browser (only needed outside the HA sidebar). */
 export function getApiToken(): string | null {

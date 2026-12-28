@@ -1,5 +1,5 @@
 REGISTRY ?= docker.io
-IMAGE_NAME ?= your-registry/guest-lock-manager
+IMAGE_NAME ?= your-registry/key-desk
 TAG ?= $(shell git rev-parse --short HEAD 2>/dev/null || echo latest)
 IMAGE := $(REGISTRY)/$(IMAGE_NAME):$(TAG)
 DEBUG_IMAGE_NAME ?= $(IMAGE_NAME)-debug
@@ -35,9 +35,9 @@ docker-run:
 api-health:
 	curl -s $(APP_URL)/api/health | jq .
 
-# Needs an API token unless run through ingress: make api-status GLM_TOKEN=glm_...
+# Needs an API token unless run through ingress: make api-status KD_TOKEN=kd_...
 api-status:
-	curl -s $(if $(GLM_TOKEN),-H "Authorization: Bearer $(GLM_TOKEN)") $(APP_URL)/api/status | jq .
+	curl -s $(if $(KD_TOKEN),-H "Authorization: Bearer $(KD_TOKEN)") $(APP_URL)/api/status | jq .
 
 
 # --- Home Assistant dev loop (see scripts/ha-dev.sh) ---

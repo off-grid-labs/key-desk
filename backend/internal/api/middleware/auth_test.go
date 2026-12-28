@@ -10,8 +10,8 @@ import (
 	"time"
 
 	"github.com/gorilla/mux"
-	"github.com/guest-lock-manager/backend/internal/auth"
-	"github.com/guest-lock-manager/backend/internal/storage"
+	"github.com/off-grid-labs/key-desk/backend/internal/auth"
+	"github.com/off-grid-labs/key-desk/backend/internal/storage"
 )
 
 func TestAuth(t *testing.T) {
@@ -63,7 +63,7 @@ func TestAuth(t *testing.T) {
 		{"ingress no token", "POST", "/api/static-pins", IngressProxyIP, "", 200, false},
 		{"ingress tokens", "GET", "/api/tokens", IngressProxyIP, "", 200, false},
 		{"lan no token", "GET", "/api/guest-pins", lan, "", 401, false},
-		{"lan bad token", "GET", "/api/guest-pins", lan, "glm_nope_nope_nope_nope", 401, false},
+		{"lan bad token", "GET", "/api/guest-pins", lan, "kd_nope_nope_nope_nope", 401, false},
 		{"expired", "GET", "/api/guest-pins", lan, old, 401, false},
 		{"read get masked", "GET", "/api/guest-pins", lan, read, 200, true},
 		{"read post", "POST", "/api/static-pins", lan, read, 403, false},

@@ -14,15 +14,15 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/guest-lock-manager/backend/internal/api"
-	"github.com/guest-lock-manager/backend/internal/auth"
-	"github.com/guest-lock-manager/backend/internal/calendar"
-	"github.com/guest-lock-manager/backend/internal/lock"
-	"github.com/guest-lock-manager/backend/internal/notify"
-	"github.com/guest-lock-manager/backend/internal/pin"
-	"github.com/guest-lock-manager/backend/internal/slotmap"
-	"github.com/guest-lock-manager/backend/internal/storage"
-	"github.com/guest-lock-manager/backend/internal/websocket"
+	"github.com/off-grid-labs/key-desk/backend/internal/api"
+	"github.com/off-grid-labs/key-desk/backend/internal/auth"
+	"github.com/off-grid-labs/key-desk/backend/internal/calendar"
+	"github.com/off-grid-labs/key-desk/backend/internal/lock"
+	"github.com/off-grid-labs/key-desk/backend/internal/notify"
+	"github.com/off-grid-labs/key-desk/backend/internal/pin"
+	"github.com/off-grid-labs/key-desk/backend/internal/slotmap"
+	"github.com/off-grid-labs/key-desk/backend/internal/storage"
+	"github.com/off-grid-labs/key-desk/backend/internal/websocket"
 )
 
 // loadSetting fetches a single setting value by key, returning an empty string if missing.
@@ -92,7 +92,7 @@ func main() {
 	if err := os.MkdirAll(*dataDir, 0o755); err != nil {
 		log.Fatalf("Failed to create data directory %q: %v", *dataDir, err)
 	}
-	dbPath := *dataDir + "/guest-lock-manager.db"
+	dbPath := *dataDir + "/key-desk.db"
 	db, err := storage.NewDB(dbPath)
 	if err != nil {
 		log.Fatalf("Failed to open database: %v", err)

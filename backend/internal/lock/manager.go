@@ -8,8 +8,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/guest-lock-manager/backend/internal/storage"
-	"github.com/guest-lock-manager/backend/internal/storage/models"
+	"github.com/off-grid-labs/key-desk/backend/internal/storage"
+	"github.com/off-grid-labs/key-desk/backend/internal/storage/models"
 )
 
 // Manager orchestrates lock operations and PIN synchronization.

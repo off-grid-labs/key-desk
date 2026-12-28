@@ -13,13 +13,13 @@ import (
 	"time"
 
 	"github.com/gorilla/mux"
-	"github.com/guest-lock-manager/backend/internal/auth"
+	"github.com/off-grid-labs/key-desk/backend/internal/auth"
 )
 
 // IngressProxyIP is where Home Assistant's ingress proxy (the Supervisor)
 // connects from. Requests from it were already authenticated by HA.
 var IngressProxyIP = func() string {
-	if v := os.Getenv("GLM_INGRESS_PROXY_IP"); v != "" {
+	if v := os.Getenv("KD_INGRESS_PROXY_IP"); v != "" {
 		return v
 	}
 	return "172.30.32.2"
@@ -128,14 +128,14 @@ func Auth(store *auth.Store) mux.MiddlewareFunc {
 			raw := tokenFrom(r, tmpl == "/api/ws")
 			if raw == "" {
 				logDenied(ip, tmpl, "no token")
-				w.Header().Set("WWW-Authenticate", `Bearer realm="guest-lock-manager"`)
+				w.Header().Set("WWW-Authenticate", `Bearer realm="key-desk"`)
 				WriteError(w, http.StatusUnauthorized, "unauthorized", "An API token is required. Create one in Settings → API tokens (from the Home Assistant sidebar).")
 				return
 			}
 			tok, err := store.Authenticate(r.Context(), raw, ip)
 			if err != nil {
 				logDenied(ip, tmpl, err.Error())
-				w.Header().Set("WWW-Authenticate", `Bearer realm="guest-lock-manager", error="invalid_token"`)
+				w.Header().Set("WWW-Authenticate", `Bearer realm="key-desk", error="invalid_token"`)
 				WriteError(w, http.StatusUnauthorized, "unauthorized", "The API token is invalid, expired or revoked")
 				return
 			}

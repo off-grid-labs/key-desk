@@ -14,7 +14,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/guest-lock-manager/backend/internal/storage"
+	"github.com/off-grid-labs/key-desk/backend/internal/storage"
 )
 
 // Scopes, from least to most access.
@@ -25,7 +25,7 @@ const (
 )
 
 // TokenPrefix starts every token, so leaked tokens are easy to recognise.
-const TokenPrefix = "glm_"
+const TokenPrefix = "kd_"
 
 var rank = map[string]int{ScopeRead: 1, ScopeLock: 2, ScopeFull: 3}
 

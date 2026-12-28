@@ -8,8 +8,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/guest-lock-manager/backend/internal/pin"
-	"github.com/guest-lock-manager/backend/internal/storage/models"
+	"github.com/off-grid-labs/key-desk/backend/internal/pin"
+	"github.com/off-grid-labs/key-desk/backend/internal/storage/models"
 )
 
 // Code methods a calendar can use for its guests' codes.

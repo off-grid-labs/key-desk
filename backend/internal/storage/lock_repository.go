@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/guest-lock-manager/backend/internal/storage/models"
+	"github.com/off-grid-labs/key-desk/backend/internal/storage/models"
 )
 
 // LockRepository provides data access for managed locks.

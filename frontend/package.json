@@ -1,5 +1,5 @@
 {
-  "name": "guest-lock-manager-frontend",
+  "name": "key-desk-frontend",
   "version": "0.1.0",
   "description": "Frontend UI for the Key Desk Home Assistant app",
   "type": "module",
